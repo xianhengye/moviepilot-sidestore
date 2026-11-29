@@ -7,15 +7,15 @@
       "bundleIdentifier": "com.moviepilot.app",
       "developerName": "jxxghp",
       "localizedDescription": "MoviePilot 的 iOS / iPadOS 客户端。",
-      "iconURL": "https://raw.githubusercontent.com/jxxghp/MoviePilot-App/v2.0.14/ios/MoviePilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://raw.githubusercontent.com/jxxghp/MoviePilot-App/v2.0.16/ios/MoviePilot/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "versions": [
         {
-          "version": "2.0.14",
-          "date": "2026-11-29T05:18:21Z",
-          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.14/MoviePilot-2.0.14-ios-unsigned.ipa",
-          "size": 52202591,
+          "version": "2.0.16",
+          "date": "2026-11-29T15:01:52Z",
+          "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.16/MoviePilot-2.0.16-ios-unsigned.ipa",
+          "size": 52233186,
           "minOSVersion": "16.0",
-          "localizedDescription": "发布说明：https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.0.14"
+          "localizedDescription": "发布说明：https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.0.16"
         }
       ]
     }
